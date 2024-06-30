@@ -90,19 +90,58 @@ Which full costs do you have?
 Step 1: what do you need?
 Step2: which costs do you have for each of these items?
 
-Hidden costs: 
-Buildings, insurance, utilities (water, waste disposal, heating etc.)
-Cooling and electricity for data centres and other large specialised equipment may not be included in standard indirects – you may have to budget for additional costs
-Central systems e.g. library, administration and other centrally-funded staff, general IT
+Personnel - personnel costs
+Other Direct costs (other than personnel) for providing access can include:
+   	• Costs of contracts for maintenance and repair for the functioning of the installation (if not capitalised).
+   	• Costs of consumables specifically used for the installation and the research work of the users.
+   	• Costs of contracts for installation management, including security fees, insurance costs, quality control and
+      	certification, specifically incurred for the functioning of the installation.
+   	• Costs of energy power and water supplied for the installation (e.g. Cooling and electricity for data centres).
+   	• Costs of general services when included in the provided access services (e.g. library costs, shipping costs).
+   	• Costs of software licence, internet connection or other electronic services for data management and computing
+      	when they are needed to provide access services,
+   	• Costs of specific scientific services included in the access provided or needed for the provision of access.
+• Costs of Buildings, insurance, utilities (water, waste disposal, heating etc.)
+• Cost for Central systems e.g. library, administration and other centrally-funded staff, general IT
+
+
+
+
+Exercise: 
+Imagine you are funding a small service at the academic organisation, and you need to know what are your costs of your service. 
+Fill it in the table, and calculate total costs of operation in one year. Try to estimate the costs that you cannot know. 
+
+## Unit cost concept: 
+Cost of service / amount of service = Unit cost
+
+Amount of service - number of units you provide per year. 
+Unit can be an hour, a day, a project.
+What is your unit cost?
+How do you track the number of units?
+
+However, funders often define the unit type and how much they pay for the unit. 
+e.g. some pay per day_: e.g. Instruct ERIC pays per day, different sum for each technology type, but limits the funding to a specific number of days.
+some pay per project, e.g. DFG pays researchers who then forward that part of the funding to the facilities. 
+
+Some pay fixed rate per service type (DFG, Instruct), some per project, some (EC) pays for your own costs without depreciation. 
+
+
+	Researchers working for academic institutions, for access to Czech Nodes	User access fees and imaging related special sample preparation	Periodic calls	Max 100.000 CZK (approx. 3,800 Euros) per project
+ 
+***
 
 
 # Managing projects
-In this section we do not have time to learn practices about project management, or to go into methods of project management in details. 
-We can look into the project management from a philosophical almost point of view - to make sure what does managing a project, especially a grant funded one, includes. And I will give you lists of tools that you can use for these activities. 
+In this section we do not have time to learn how to use different project management methods, and specificities about each one. 
+
+Due to time constrains,we can only look into the project management from a philosophical almost point of view - to understand what managing a project, especially a grant funded one, includes, and to be able to link practices of project management with the funding of RIs. 
+there are many tools that one can use for different types of project management, and we will provide links to them. 
+
+What does managing a project include:
 
  
 <img width="947" alt="Screenshot 2024-06-30 at 11 36 50" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/7f8f69de-b65e-44b0-9d33-d1710fe97ffd">
 
 
-
+Example: 
 
