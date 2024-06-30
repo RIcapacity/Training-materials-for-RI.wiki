@@ -3,12 +3,17 @@ VIEW FOR THE TRAINEE
 # Summary and set-ups
 
 ## ****Lesson motivation and learning objectives ****
-1. how can grants be used to fund the operation of RIs (What are the costs of running a RI, Which of these costs can grants fund)
-
-2. basic concepts of grant and project management
 
 
 The purpose of this lesson is to discuss how you can cover some of the costs of the RI operation using grants, and what are the good management practices for the externally funded grants. We will point to the available tools for project management and aim to reduce fear of using grants to support innovative parts of your RI and broaden services. 
+
+**Learning outcomes**
+Which costs you have
+How do you get paid for these costs
+How you depend on/can use grants and funders for these costs
+
+How you manage grants and projects well - basic overview
+
 
 This lesson is part of the curriculum for training scientists and engineers for the roles of research infrastructure scientists and should be taken in the context of the structured curriculum.
 
@@ -27,12 +32,13 @@ Participants need their laptops and should plan to participate actively.
 
 Timeline of the lesson:
 0-10 introduction
-10-15: which funders could offer funding for RIs?
+10-15: Activity: question to the audience: which funders could offer funding for RIs?
 15-60 introduction to the costs of the RIs that need covering
-- how are RIs funded
-- activity identifying money sources
+- what are the models of the RI funding 
+- activity identifying money sources - who pays operation of RIs
 - identifying the costs of the RI operation: what do you need to pay for, and which costs come with these items
-- definition of the unit cost, and what does EC pay for, what do others pay for
+- how do you charge for the access to your RI- definition of the unit cost and how unit costs changes in different funding sources
+
 60-70 break
 70-120 how you manage grants and projects
 -management starts with planning, defining goals and stakeholders, budgets and time, risks and steps.
@@ -78,7 +84,8 @@ _* ESFRI RIs (Instruct, Euro-BioImaging and others). _
 Useful Links: 
 Life science research infrastructures https://lifescience-ri.eu/catalogue-of-services.html#ui-id-1_
 All ESFRI infrastructures https://ri-portfolio.esfri.eu/ri-portfolio/table/
-
+National funders https://www.dfg.de/resource/blob/168406/07b36f5f1b2ab1a7ffa1eaafcfab5ecf/55-04-en-data.pdf
+EC infrastructure calls: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2023-2024/wp-3-research-infrastructures_horizon-2023-2024_en.pdf
 
 
 # Question: What are the costs of the RI?
@@ -86,10 +93,12 @@ All ESFRI infrastructures https://ri-portfolio.esfri.eu/ri-portfolio/table/
 Imagine:
 You are starting a company to provide scientific services for one technology.
 Which full costs do you have?
+Activity: List all the costs related to the research infrastructure
 
-Step 1: what do you need?
-Step2: which costs do you have for each of these items?
+Result:
+Operational and Investment costs
 
+Operational costs:
 Personnel - personnel costs
 Other Direct costs (other than personnel) for providing access can include:
    	• Costs of contracts for maintenance and repair for the functioning of the installation (if not capitalised).
@@ -101,8 +110,17 @@ Other Direct costs (other than personnel) for providing access can include:
    	• Costs of software licence, internet connection or other electronic services for data management and computing
       	when they are needed to provide access services,
    	• Costs of specific scientific services included in the access provided or needed for the provision of access.
-• Costs of Buildings, insurance, utilities (water, waste disposal, heating etc.)
-• Cost for Central systems e.g. library, administration and other centrally-funded staff, general IT
+
+**Indirect costs (often overseen and very rarely funded): **
+
+Costs of hiring (advertising, interviewing)
+Staff training, conferences, travel, subsistence
+Publication fees
+Meeting rooms, hospitality
+Stationary, printing
+Personal hardware
+Costs of Buildings, insurance, utilities for staff (water, waste disposal, heating etc.)
+Cost for central systems e.g. library, administration and other centrally-funded staff, general IT
 
 
 
@@ -110,6 +128,11 @@ Other Direct costs (other than personnel) for providing access can include:
 Exercise: 
 Imagine you are funding a small service at the academic organisation, and you need to know what are your costs of your service. 
 Fill it in the table, and calculate total costs of operation in one year. Try to estimate the costs that you cannot know. 
+<img width="878" alt="Screenshot 2024-06-30 at 18 32 24" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/49fb2914-ef4b-45f7-a7a6-e1ff21a09c8c">
+
+https://docs.google.com/spreadsheets/d/19BriyctQjMgDQeHo4T_ilWzWXC98SAq7KWi6nUg7aqQ/edit?usp=sharing
+
+
 
 ## Unit cost concept: 
 Cost of service / amount of service = Unit cost
@@ -119,22 +142,24 @@ Unit can be an hour, a day, a project.
 What is your unit cost?
 How do you track the number of units?
 
-However, funders often define the unit type and how much they pay for the unit. 
-e.g. some pay per day_: e.g. Instruct ERIC pays per day, different sum for each technology type, but limits the funding to a specific number of days.
-some pay per project, e.g. DFG pays researchers who then forward that part of the funding to the facilities. 
+# How do you recover some of your operational costs from the users and funders
 
-Some pay fixed rate per service type (DFG, Instruct), some per project, some (EC) pays for your own costs without depreciation. 
+<img width="16384" alt="funding mechanisms of the RIs" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30f78e32-3260-4071-8812-4cd6ca78001b">
 
 
-	Researchers working for academic institutions, for access to Czech Nodes	User access fees and imaging related special sample preparation	Periodic calls	Max 100.000 CZK (approx. 3,800 Euros) per project
- 
+
 ***
 
 
 # Managing projects
-In this section we do not have time to learn how to use different project management methods, and specificities about each one. 
+In this section we do not have time to learn how to use different project management methods, and the specificities about each one. 
 
-Due to time constrains,we can only look into the project management from a philosophical almost point of view - to understand what managing a project, especially a grant funded one, includes, and to be able to link practices of project management with the funding of RIs. 
+We can only look into the project management from an almost "philosophical" point of view - to understand what managing a project, especially a grant funded one, includes, and to be able to link practices of project management with the funding of RIs. 
+
+When you have a project, you have one unit of work which is limited in time, in its activities and has a defined goal. 
+You want to get the project to the right result, and that's why you need to manage it. Without management, you might get off the track (missing the goal), or break the constrains you have in time, budget etc. 
+
+
 there are many tools that one can use for different types of project management, and we will provide links to them. 
 
 What does managing a project include:
