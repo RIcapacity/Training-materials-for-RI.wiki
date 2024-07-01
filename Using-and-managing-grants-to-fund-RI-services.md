@@ -224,7 +224,7 @@ Looking in detail, each step includes a number of actions and to go through it, 
 
 
 <img width="4447" alt="project management workflow and tools" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30c56111-55df-4c1e-ba90-0a6e839f733f">
-For the full view, visit https://www.figma.com/board/ONJ5549oCrmzIfvEEHQXj5/using-and-managing-grants-to-fund-the-RIs?node-id=1-3267&t=UHiwxrkWhSCkJ5Co-1 
+For the full view, visit https://www.figma.com/board/ONJ5549oCrmzIfvEEHQXj5/using-and-managing-grants-to-fund-the-RIs?node-id=1-3267&t=UHiwxrkWhSCkJ5Co-1
 
 
 
