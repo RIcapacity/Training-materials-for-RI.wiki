@@ -192,12 +192,14 @@ When you have a project, you have one unit of work which is limited in time, in 
 You want to get the project to the right result, and that's why you need to manage it. Without management, you might get off the track (missing the goal), or break the constrains you have in time, budget etc. 
 
 
-there are many tools that one can use for different types of project management, and we will provide links to them. 
+there are many tools that one can use for different types of project management, and links to them are at the bottom.
 
 What does managing a project include:
 
  
 <img width="952" alt="Screenshot 2024-06-30 at 19 15 31" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/1b76adbf-fa67-45b2-979a-97b2d38c0e11">
+
+Looking in detail, each step includes a number of actions and do go through it, there are multople tools available:
 
 
 Terminology explanation:
@@ -211,5 +213,6 @@ Swot analysis: https://docs.google.com/spreadsheets/d/121issP3Kl3mVYLzWC3sCXoMxP
 Many project management excel templates: https://www.vertex42.com/ExcelTemplates/excel-project-management.html
 Risk management table https://docs.google.com/spreadsheets/d/14Uos5sF537SYj-N_5qT3h_D0pfDbpAdbhqCnRRgZOzA/edit?usp=sharing
 Overview of commercial project management tools: https://docs.google.com/spreadsheets/d/1wlsJJR2x64tuuOJzPN7tDFH5dM2AWtTMiOZckr967mc/edit?gid=0#gid=0
+Project charter template: https://docs.google.com/spreadsheets/d/12CrseEr6PgLgyNPfudjiQBtmxIA-9-RmUQF65EA8M1U/edit?usp=sharing
 
 
