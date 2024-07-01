@@ -69,27 +69,34 @@ The term "recharging" is used to highlight the process of redistributing or reco
 
 <img width="470" alt="Screenshot 2024-07-01 at 12 55 51" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/92e4d132-a930-4960-ac9b-7244ddc4bc55">
 
-ACTIVITY - whole group - 
-
-**whom do the facilities charge?**
+Activity 1: Using the online whiteboard at the link below, in the Activity 1 window, let's analyse two topics:
 https://www.figma.com/board/ONJ5549oCrmzIfvEEHQXj5/using-and-managing-grants-to-fund-the-RIs?node-id=1-3267&t=UHiwxrkWhSCkJ5Co-1
+1. Whom do the facilities charge?
+2. Where does the money come from?
 
-**Where does the money come from?**
-public funders, governments, tax payers, private persons/foundations, companies.
 
-
-_Result: _
+_Result 1: _
 _RI charge their costs to _
 _* the academic users (internal or external user), who get budget to pay for the RI activities either from their institutes or from the grants._
 _* the commercial users, if allowed at their organisation (often impossible at many academic organisations as seen as profit making). _
 _* the funders directly, when they raise the grants that covers access by unknowns users in the defined time period._
 _* ESFRI RIs (Instruct, Euro-BioImaging and others). _
 
+_The money comes from combinations of public funders, governments, tax payers, private persons/foundations, companies._
+
 Useful Links: 
 Life science research infrastructures https://lifescience-ri.eu/catalogue-of-services.html#ui-id-1_
 All ESFRI infrastructures https://ri-portfolio.esfri.eu/ri-portfolio/table/
 National funders https://www.dfg.de/resource/blob/168406/07b36f5f1b2ab1a7ffa1eaafcfab5ecf/55-04-en-data.pdf
 EC infrastructure calls: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2023-2024/wp-3-research-infrastructures_horizon-2023-2024_en.pdf
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/unit-cost-decision-research-infrastructures_horizon-euratom_en.pdf
+EC unit cost calculator transnational access
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/calculator_he-un-ri-ta_en.xlsx
+
+EC unit cost calculator virtual access
+https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/calculator_he-un-ri-va_en.xlsx
+
+
 
 ## Question: What are the costs of the RI?
 
@@ -98,42 +105,46 @@ EC infrastructure calls: https://ec.europa.eu/info/funding-tenders/opportunities
 Imagine:
 You are starting a company to provide scientific services for one technology.
 Which full costs do you have?
-Activity: List all the costs related to the research infrastructure
 
-Result:
-Operational and Investment costs
+Activity 2: Using the online whiteboard, Activity 2 section, list all the costs related to the research infrastructure
+https://www.figma.com/board/ONJ5549oCrmzIfvEEHQXj5/using-and-managing-grants-to-fund-the-RIs?node-id=1-3267&t=UHiwxrkWhSCkJ5Co-1
 
-Operational costs:
-Personnel - personnel costs
-Other Direct costs (other than personnel) for providing access can include:
-   	• Costs of contracts for maintenance and repair for the functioning of the installation (if not capitalised).
-   	• Costs of consumables specifically used for the installation and the research work of the users.
-   	• Costs of contracts for installation management, including security fees, insurance costs, quality control and
-      	certification, specifically incurred for the functioning of the installation.
-   	• Costs of energy power and water supplied for the installation (e.g. Cooling and electricity for data centres).
-   	• Costs of general services when included in the provided access services (e.g. library costs, shipping costs).
-   	• Costs of software licence, internet connection or other electronic services for data management and computing
-      	when they are needed to provide access services,
-   	• Costs of specific scientific services included in the access provided or needed for the provision of access.
+_Result, sorted in cost categories:_
 
-**Indirect costs (often overseen and very rarely funded): **
+_1. Investment and reinvestment costs_
+_2. Operational costs:_
+_Personnel - personnel costs_
+_Other Direct costs (other than personnel) for providing access can include:_
+   	_• Costs of contracts for maintenance and repair for the functioning of the installation (if not capitalised)._
+   	_• Costs of consumables specifically used for the installation and the research work of the users._
+   	_• Costs of contracts for installation management, including security fees, insurance costs, quality control and_
+      	_certification, specifically incurred for the functioning of the installation._
+   	_• Costs of energy power and water supplied for the installation (e.g. Cooling and electricity for data centres)._
+   	_• Costs of general services when included in the provided access services (e.g. library costs, shipping costs)._
+   	_• Costs of software licence, internet connection or other electronic services for data management and computing_
+      	_when they are needed to provide access services,_
+   	_• Costs of specific scientific services included in the access provided or needed for the provision of access._
 
-Costs of hiring (advertising, interviewing)
-Staff training, conferences, travel, subsistence
-Publication fees
-Meeting rooms, hospitality
-Stationary, printing
-Personal hardware
-Costs of Buildings, insurance, utilities for staff (water, waste disposal, heating etc.)
-Cost for central systems e.g. library, administration and other centrally-funded staff, general IT
+_**Indirect costs (often overseen and very rarely funded): **_
+
+_Costs of hiring (advertising, interviewing)_
+_Staff training, conferences, travel, subsistence_
+_Publication fees_
+_Meeting rooms, hospitality_
+_Stationary, printing_
+_Personal hardware_
+_Costs of Buildings, insurance, utilities for staff (water, waste disposal, heating etc.)_
+_Cost for central systems e.g. library, administration and other centrally-funded staff, general IT_
 
 
 
 <img width="470" alt="Screenshot 2024-07-01 at 12 55 51" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/0f45b2aa-609a-47e1-9ce7-e2cb129b1da2">
 
-Exercise: 
-Imagine you are funding a small service at the academic organisation, and you need to know what are your costs of your service. 
-Fill it in the table, and calculate total costs of operation in one year. Try to estimate the costs that you cannot know. 
+Now that you have the list of possible costs, let's calculate how much you should charge for your service, assuming that you are starting to offer the technology which you are developing as your ARISE project if possible. If not possible, please pick something related with which you feel more comfortable (e.g. a service that you wish to provide in the future).  
+
+Activity 3: 
+
+Fill the costs that you can expect for your concrete service (e.g. your project) in the table linked below, and calculate total costs of operation in one year. Try to estimate the costs that you cannot know. 
 <img width="878" alt="Screenshot 2024-06-30 at 18 32 24" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/49fb2914-ef4b-45f7-a7a6-e1ff21a09c8c">
 
 https://docs.google.com/spreadsheets/d/19BriyctQjMgDQeHo4T_ilWzWXC98SAq7KWi6nUg7aqQ/edit?usp=sharing
@@ -146,10 +157,22 @@ Cost of service / amount of service = Unit cost
 Amount of service - number of units you provide per year. 
 Unit can be an hour, a day, a project.
 What is your unit cost?
-How do you track the number of units?
+How do you track the number of units - this question we will answer on some of the future sessions.
+
+EC definition of the Unit cost for transnational access: 
+average annual total access costs to the installation (over past two years)
+divided by
+average annual total quantity of access to the installation (over past two years)
+
+EC definition of the unit cost for the virtual access:
+total virtual access costs to the installation over the last year
+divided by
+total quantity of virtual access to the installation over the last year
+
 
 ## How do you recover some of your operational costs from the users and funders
 
+Let us discuss the information presented with the image below. 
 
 <img width="2231" alt="using and managing grants to fund the RIs" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/8057d4e3-e3d6-4597-a74c-b52a850eaef4">
 
@@ -182,5 +205,11 @@ Terminology explanation:
 
 
 
-Example: 
+**Tools and resources:**
+Work breakdown structure: https://docs.google.com/spreadsheets/d/1nthhhr9dAH2s1R0fKAeb2w0Msic-9KeY/edit?gid=1412906404#gid=1412906404
+Swot analysis: https://docs.google.com/spreadsheets/d/121issP3Kl3mVYLzWC3sCXoMxPs2Dhh0y/edit?gid=1391711414#gid=1391711414
+Many project management excel templates: https://www.vertex42.com/ExcelTemplates/excel-project-management.html
+Risk management table https://docs.google.com/spreadsheets/d/14Uos5sF537SYj-N_5qT3h_D0pfDbpAdbhqCnRRgZOzA/edit?usp=sharing
+Overview of commercial project management tools: https://docs.google.com/spreadsheets/d/1wlsJJR2x64tuuOJzPN7tDFH5dM2AWtTMiOZckr967mc/edit?gid=0#gid=0
+
 
