@@ -206,7 +206,7 @@ What does managing a project include:
 Looking in detail, each step includes a number of actions and do go through it, there are multiple tools available:
 
 
-<img width="4461" alt="project management workflow" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/e8437b1e-5661-49b4-8283-255888fe5596">
+<img width="4447" alt="project management workflow and tools" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30c56111-55df-4c1e-ba90-0a6e839f733f">
 
 
 
