@@ -48,7 +48,9 @@ The term "recharging" is used to highlight the process of redistributing or reco
 
 ***
 
-# Question: How are research infrastructures funded?
+# Part 1: FUNDING RIs
+
+## Question: How are research infrastructures funded?
 
 
 There are different ways the research infrastructures are funded, depending on the organisation.
@@ -64,6 +66,8 @@ Mixed model operation means that some of the costs are directly covered by the c
 
 Terminology: 
 The term "recharging" is used to highlight the process of redistributing or recovering costs _within an organization _. Charging is often used for the external users.
+
+<img width="470" alt="Screenshot 2024-07-01 at 12 55 51" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/92e4d132-a930-4960-ac9b-7244ddc4bc55">
 
 ACTIVITY - whole group - 
 
@@ -87,8 +91,9 @@ All ESFRI infrastructures https://ri-portfolio.esfri.eu/ri-portfolio/table/
 National funders https://www.dfg.de/resource/blob/168406/07b36f5f1b2ab1a7ffa1eaafcfab5ecf/55-04-en-data.pdf
 EC infrastructure calls: https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/wp-call/2023-2024/wp-3-research-infrastructures_horizon-2023-2024_en.pdf
 
+## Question: What are the costs of the RI?
 
-# Question: What are the costs of the RI?
+<img width="470" alt="Screenshot 2024-07-01 at 12 55 51" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/daea5cc1-d274-443e-b0ad-5da353401770">
 
 Imagine:
 You are starting a company to provide scientific services for one technology.
@@ -124,6 +129,7 @@ Cost for central systems e.g. library, administration and other centrally-funded
 
 
 
+<img width="470" alt="Screenshot 2024-07-01 at 12 55 51" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/0f45b2aa-609a-47e1-9ce7-e2cb129b1da2">
 
 Exercise: 
 Imagine you are funding a small service at the academic organisation, and you need to know what are your costs of your service. 
@@ -142,16 +148,19 @@ Unit can be an hour, a day, a project.
 What is your unit cost?
 How do you track the number of units?
 
-# How do you recover some of your operational costs from the users and funders
+## How do you recover some of your operational costs from the users and funders
 
-<img width="16384" alt="funding mechanisms of the RIs" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30f78e32-3260-4071-8812-4cd6ca78001b">
+
+<img width="2231" alt="using and managing grants to fund the RIs" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/8057d4e3-e3d6-4597-a74c-b52a850eaef4">
 
 
 
 ***
 
 
-# Managing projects
+
+
+# Part 2: MANAGING PROJECTS
 In this section we do not have time to learn how to use different project management methods, and the specificities about each one. 
 
 We can only look into the project management from an almost "philosophical" point of view - to understand what managing a project, especially a grant funded one, includes, and to be able to link practices of project management with the funding of RIs. 
@@ -165,7 +174,12 @@ there are many tools that one can use for different types of project management,
 What does managing a project include:
 
  
-<img width="947" alt="Screenshot 2024-06-30 at 11 36 50" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/7f8f69de-b65e-44b0-9d33-d1710fe97ffd">
+<img width="952" alt="Screenshot 2024-06-30 at 19 15 31" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/1b76adbf-fa67-45b2-979a-97b2d38c0e11">
+
+
+Terminology explanation:
+<img width="999" alt="Screenshot 2024-06-30 at 19 15 44" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/51be1024-f0a5-47c9-95d2-c4070c2d0342">
+
 
 
 Example: 
