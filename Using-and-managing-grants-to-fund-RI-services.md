@@ -184,26 +184,30 @@ Let us discuss the information presented with the image below.
 
 
 # Part 2: MANAGING PROJECTS
-In this section we do not have time to learn how to use different project management methods, and the specificities about each one. 
 
-We can only look into the project management from an almost "philosophical" point of view - to understand what managing a project, especially a grant funded one, includes, and to be able to link practices of project management with the funding of RIs. 
+
+In this section we can look into the project management from an almost "philosophical" point of view - to understand what managing a project, especially a grant funded one, includes, and which tools and practices can or need to be adopted to manage the project for e.g. funding user access or developing novel technology. 
 
 When you have a project, you have one unit of work which is limited in time, in its activities and has a defined goal. 
 You want to get the project to the right result, and that's why you need to manage it. Without management, you might get off the track (missing the goal), or break the constrains you have in time, budget etc. 
 
+Both operation and projects bring you to outcomes, and you can use both to reach your objectives. 
+However, under operation we understand Ongoing, Repetitive work, giving Repetitive output and Once achieved, new objectives are adopted. This could be for example a work of routine sequencing. 
 
-there are many tools that one can use for different types of project management, and links to them are at the bottom.
+Under Projects, we understand New, original work, which is Limited in time, and giving Unique output, which is Terminated once 
+objectives are met. this could be optimisation of the protocol for new analysis for the new type of sample, or provision of a specific block of services for cancer analysis (if the facility normally does not limit the application but technology type), development of a new technology. 
+
 
 What does managing a project include:
 
  
 <img width="952" alt="Screenshot 2024-06-30 at 19 15 31" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/1b76adbf-fa67-45b2-979a-97b2d38c0e11">
 
-Looking in detail, each step includes a number of actions and do go through it, there are multople tools available:
+Looking in detail, each step includes a number of actions and do go through it, there are multiple tools available:
 
 
-Terminology explanation:
-<img width="999" alt="Screenshot 2024-06-30 at 19 15 44" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/51be1024-f0a5-47c9-95d2-c4070c2d0342">
+<img width="16384" alt="project management workflow" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/542e2ec5-4baa-474c-8829-d121e5196cc4">
+
 
 
 
