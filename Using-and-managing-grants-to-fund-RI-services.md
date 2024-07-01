@@ -1,8 +1,8 @@
-VIEW FOR THE TRAINEE
+VIEW FOR THE TRAINEE - in development
 
 # Summary and set-ups
 
-## ****Lesson motivation and learning objectives ****
+## Lesson motivation and learning objectives 
 
 
 The purpose of this lesson is to discuss how you can cover some of the costs of the RI operation using grants, and what are the good management practices for the externally funded grants. We will point to the available tools for project management and aim to reduce fear of using grants to support innovative parts of your RI and broaden services. 
@@ -224,7 +224,7 @@ Looking in detail, each step includes a number of actions and to go through it, 
 
 
 <img width="4447" alt="project management workflow and tools" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30c56111-55df-4c1e-ba90-0a6e839f733f">
-
+For the full view, visit https://www.figma.com/board/ONJ5549oCrmzIfvEEHQXj5/using-and-managing-grants-to-fund-the-RIs?node-id=1-3267&t=UHiwxrkWhSCkJ5Co-1 
 
 
 
