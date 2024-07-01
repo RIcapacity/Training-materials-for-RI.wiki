@@ -188,22 +188,39 @@ Let us discuss the information presented with the image below.
 
 In this section we can look into the project management from an almost "philosophical" point of view - to understand what managing a project, especially a grant funded one, includes, and which tools and practices can or need to be adopted to manage the project for e.g. funding user access or developing novel technology. 
 
+## What is a project
+
 When you have a project, you have one unit of work which is limited in time, in its activities and has a defined goal. 
 You want to get the project to the right result, and that's why you need to manage it. Without management, you might get off the track (missing the goal), or break the constrains you have in time, budget etc. 
 
 Both operation and projects bring you to outcomes, and you can use both to reach your objectives. 
 However, under operation we understand Ongoing, Repetitive work, giving Repetitive output and Once achieved, new objectives are adopted. This could be for example a work of routine sequencing. 
 
-Under Projects, we understand New, original work, which is Limited in time, and giving Unique output, which is Terminated once 
+Under projects, we understand New, original work, which is Limited in time, and giving Unique output, which is Terminated once 
 objectives are met. this could be optimisation of the protocol for new analysis for the new type of sample, or provision of a specific block of services for cancer analysis (if the facility normally does not limit the application but technology type), development of a new technology. 
 
+## Short overview of schools of project management
 
-What does managing a project include:
+There are multiple schools of project management, and they all come with their own practices, eventually specific templates for documents, and especially terminology. 
+
+Two major ones, that can be seen as two extremes, are traditional project management (Waterfall) and Agile project management. In traditional project management the Scope of the project is fixed - How you plan to achieve the goals, and timeline and resources are estimated. Project flows through the phases: define goals, build the outputs, release them. Most funders ask researchers to set up the projects as traditional projects. 
+Agile project management fixes the Time and Resources, but leaves the scope flexible. It also foresees step wise definition of the scope - trying solutions and evaluating after each "sprint" if you are closer to the good, useful outcome, and adjusting the scope (work done to achieve goals) to come closer to the optimal goal. This is much closer to the reality of the research work. 
+
+In the last few years a Hybrid model originates, that mixes both agile and traditional principles of project management
+The most important principles of hybrid project management include:
+* Tailored approach: select the best practices from both traditional and Agile project management methodologies based on the unique requirements of the project.
+* Hybrid project life cycle: may include a structured planning phase, followed by a series of sprints or iterations that allow for continuous feedback and adjustment.
+* Change management: be prepared to manage change requests throughout the project and be able to pivot as needed to address changing requirements.
+* Communication: communicate frequently and openly with all stakeholders to ensure that everyone is aligned on the project goals, progress, and potential changes.
+
+
+
+## What does managing a project include:
 
  
 <img width="952" alt="Screenshot 2024-06-30 at 19 15 31" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/1b76adbf-fa67-45b2-979a-97b2d38c0e11">
 
-Looking in detail, each step includes a number of actions and do go through it, there are multiple tools available:
+Looking in detail, each step includes a number of actions and to go through it, there are multiple tools available:
 
 
 <img width="4447" alt="project management workflow and tools" src="https://github.com/RIcapacity/Training-materials-for-RI/assets/174009771/30c56111-55df-4c1e-ba90-0a6e839f733f">
